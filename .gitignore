@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model weights (download separately)
+checkpoints/
+weights/
+
+# Training outputs
+local_output/
+wandb/
+
+# Inference / result images
+results/
+
+# Logs
+*.log
+*.txt.bak
+
+# Internal / not for release
+NSARM_NeurIPS_2026.pdf
+readme_old.md
+文件结构说明.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
