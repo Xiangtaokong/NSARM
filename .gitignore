@@ -40,3 +40,6 @@ Thumbs.db
 # Editor
 .vscode/
 .idea/
+
+# local token file
+acc_token.sh
